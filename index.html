@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="index.css">
+    <title>you</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="paper"></div>
+        <div class="envelope"></div>
+        <div>
+            <h1 class="text">
+                <span>С ДНЕМ</span>
+                <span class="stroke" id="birthdayWord">
+                    <span>Р</span>
+                    <span>О</span>
+                    <span>Ж</span>
+                    <span>Д</span>
+                    <span>Е</span>
+                    <span>Н</span>
+                    <span>И</span>
+                    <span>Я</span>
+                    <span>!</span>
+                </span> <!-- пробел убран -->
+            </h1>
+            <div class="love">
+                <h2>С любовью</h2>
+                <h2>Je taim</h2>
+                <h2>With love</h2>
+            </div>
+            <div>
+                <p class="you">The morning light is turning blue, the feeling is bizarre (Bizarre)<br>
+                    The night is almost over, I still don't know where you are<br>
+                    The shadows, yeah, they keep me pretty like a movie star<br>
+                    Daylight makes me feel like Dracula (Dracula)<br>
+                    In the end, I hope it's you and me<br>
+                    In the darkness, I would never leave<br>
+                    You won't ever see me in the light of day<br>
+                    It's far too late, the time has come</p>
+            </div>
+            <audio id="birthdayMusic" loop>
+                <source src="musik.mp3" type="audio/mpeg">
+                Твой браузер не поддерживает аудио
+            </audio>
+            <!-- Кнопка управления (опционально) -->
+            <button id="musicControl" class="music-btn">Play</button>
+        </div>
+        <!-- Галерея изображений -->
+<div class="gallery-container">
+    <div class="gallery-header">
+    </div>
+    <div class="gallery-slider">
+        <div class="gallery-track">
+            <div class="gallery-item">
+                <img src="https://cdn.prod.website-files.com/69810f9f220beb18481f5851/69810f9f220beb18481f5954_traditional-large.avif" alt="Samurai">
+                <p>Жуля</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://cdn.prod.website-files.com/69810f9f220beb18481f5851/69810f9f220beb18481f5952_oni-large.avif" alt="Oni">
+                <p>Юму</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://cdn.prod.website-files.com/69810f9f220beb18481f5851/69810f9f220beb18481f5950_hannya-large.avif" alt="Hannya">
+                <p>Хання</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://cdn.prod.website-files.com/69810f9f220beb18481f5851/69810f9f220beb18481f594e_tengu-large.avif" alt="Tengu">
+                <p>Тэнгу</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://cdn.prod.website-files.com/69810f9f220beb18481f5851/69810f9f220beb18481f5949_hyottoko-large.avif" alt="Hyottoko">
+                <p>Хёттоко</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://cdn.prod.website-files.com/69810f9f220beb18481f5851/69810f9f220beb18481f5947_namahage-large.avif" alt="Namahage">
+                <p>Намахаге</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://cdn.prod.website-files.com/69810f9f220beb18481f5851/69810f9f220beb18481f5934_kitsune-large.avif" alt="Kitsune">
+                <p>Кицунэ</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://cdn.prod.website-files.com/69810f9f220beb18481f5851/69810f9f220beb18481f5932_okame-large.avif" alt="Okame">
+                <p>Окамэ</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://cdn.prod.website-files.com/69810f9f220beb18481f5851/69810f9f220beb18481f5930_ultraman-large.avif" alt="Ultraman">
+                <p>Ультрамен</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://cdn.prod.website-files.com/69810f9f220beb18481f5851/69810f9f220beb18481f592e_komainu-large.avif" alt="Komainu">
+                <p>Комаину</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://cdn.prod.website-files.com/69810f9f220beb18481f5851/69810f9f220beb18481f592c_animegao-large.avif" alt="Animegao">
+                <p>Анимэгао</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://cdn.prod.website-files.com/69810f9f220beb18481f5851/69810f9f220beb18481f58f0_kappa-large.avif" alt="Kappa">
+                <p>Каппа</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://cdn.prod.website-files.com/69810f9f220beb18481f5851/69810f9f220beb18481f58bb_noh-large.avif" alt="Noh">
+                <p>Но</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://cdn.prod.website-files.com/69810f9f220beb18481f5851/69810f9f220beb18481f5888_kendo-large.avif" alt="Kendo">
+                <p>Кендо</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Ползунок (range input) -->
+    <div class="gallery-slider-control">
+        <input type="range" min="0" max="13" value="0" step="1" id="galleryRange" class="gallery-range">
+    </div>
+</div>
+    </div>
+    <div class="page2">
+    <h2 class="page2-title">Выбери своего бойца</h2>
+    <div class="inventory-grid">
+        <!-- РЯД 1 (8 ячеек) -->
+        <div class="inventory-cell" data-name="Самурай">
+            <img src="https://i.pinimg.com/736x/fc/92/fd/fc92fdb036e97921ad0ac4f2815c9693.jpg" 
+                 alt="Самурай">
+        </div>
+        <div class="inventory-cell empty"></div>
+        <div class="inventory-cell empty"></div>
+        <div class="inventory-cell" data-name="Они">
+            <img src="https://i.pinimg.com/1200x/38/e9/3e/38e93e07aad7d19d8bab7f7a10d9775f.jpg" alt="Они">
+        </div>
+        <div class="inventory-cell empty"></div>
+        <div class="inventory-cell" data-name="Хання">
+            <img src="https://i.pinimg.com/736x/1b/45/3a/1b453af26f062180328613fd34b9f3b1.jpg " alt="Хання">
+        </div>
+        <div class="inventory-cell" data-name="Тэнгу">
+            <img src="https://i.pinimg.com/474x/a6/af/c3/a6afc319871aad419327acb68d1cb8e6.jpg" alt="Тэнгу">
+        </div>
+        
+        <!-- РЯД 2 (8 ячеек) -->
+        <div class="inventory-cell empty"></div>
+        <div class="inventory-cell" data-name="Хёттоко">
+            <img src="https://i.pinimg.com/736x/6c/83/99/6c83997a5931792446b084a161d951c8.jpg" alt="Хёттоко">
+        </div>
+        <div class="inventory-cell" data-name="Намахаге">
+            <img src="https://i.pinimg.com/736x/17/6f/a4/176fa4290b9c77239c55ca6dc1ebbc08.jpg" alt="Намахаге">
+        </div>
+        <div class="inventory-cell empty"></div>
+        <div class="inventory-cell empty"></div>
+        <div class="inventory-cell" data-name="Кицунэ">
+            <img src="https://i.pinimg.com/736x/e1/b5/d3/e1b5d3b3ee39d1ed1a594822615ecff0.jpg" alt="Кицунэ">
+        </div>
+        <div class="inventory-cell empty"></div>
+        <div class="inventory-cell" data-name="Окамэ">
+            <img src="https://i.pinimg.com/736x/51/92/f4/5192f47b5c8353a5e8d84cf16f74b222.jpg" alt="Окамэ">
+        </div>
+        <div class="inventory-cell" data-name="Ультрамен">
+            <img src="https://i.pinimg.com/1200x/8b/d7/37/8bd737c96501ddd7b0f26badc3a4310a.jpg" alt="Ультрамен">
+        </div>
+        
+        <!-- РЯД 3 (8 ячеек) -->
+        <div class="inventory-cell" data-name="Комаину">
+            <img src="https://i.pinimg.com/736x/7d/23/ff/7d23ff32b916f353b98ce92810b4149f.jpg" alt="Комаину">
+        </div>
+        <div class="inventory-cell empty"></div>
+        <div class="inventory-cell" data-name="Анимэгао">
+            <img src="https://i.pinimg.com/736x/1d/bf/9f/1dbf9f78431418a417588dc12d86c395.jpg" alt="Анимэгао">
+        </div>
+        <div class="inventory-cell" data-name="Каппа">
+            <img src="https://i.pinimg.com/736x/48/f6/cc/48f6cc2368b473939b713afc625e54d1.jpg" alt="Каппа">
+        </div>
+        <div class="inventory-cell empty"></div>
+        <div class="inventory-cell" data-name="Но">
+            <img src="https://i.pinimg.com/736x/9c/ce/c6/9ccec689d1afad8ba383bd1b496139eb.jpg" alt="Но">
+        </div>
+        <div class="inventory-cell empty"></div>
+        <div class="inventory-cell" data-name="Кендо">
+            <img src="https://i.pinimg.com/1200x/5e/fa/dc/5efadc76bc473b11db9ef15cc0603ad8.jpg" alt="Кендо">
+        </div>
+        
+        <!-- РЯД 4 (8 ячеек) -->
+        <div class="inventory-cell empty"></div>
+        <div class="inventory-cell" data-name="Жуля">
+            <img src="https://i.pinimg.com/736x/fc/92/fd/fc92fdb036e97921ad0ac4f2815c9693.jpg" 
+                 alt="Жуля">
+        </div>
+        <div class="inventory-cell" data-name="Юму">
+            <img src="https://i.pinimg.com/736x/ea/f0/52/eaf05234bc4724be6bdc46c3e9d6fd9a.jpg" alt="Юму">
+        </div>
+        <div class="inventory-cell empty"></div>
+        <div class="inventory-cell" data-name="Дополнительная">
+            <img src="https://i.pinimg.com/736x/d2/ab/52/d2ab5228b713be42e32a2778578d22bf.jpg" alt="Дополнительная">
+        </div>
+        <div class="inventory-cell empty"></div>
+        <div class="inventory-cell" data-name="Еще одна">
+            <img src="https://i.pinimg.com/736x/ca/f0/4f/caf04f902459656d0898e6578b2ad6a8.jpg" alt="Еще одна">
+        </div>
+        <div class="inventory-cell" data-name="Последняя">
+            <img src="https://i.pinimg.com/736x/e6/91/9b/e6919b5ace3855012275ddcc52500d2a.jpg" alt="Последняя">
+        </div>
+    </div>
+    <!-- Плеер для голосовых сообщений (скрыт по умолчанию) -->
+    <div class="voice-player" id="voicePlayer">
+        <div class="player-container">
+            <!-- Большое изображение выбранной маски -->
+            <div class="player-image-container">
+                <img id="playerImage" src="" alt="Selected mask" class="player-image">
+                <div class="player-overlay">
+                    <h3 id="playerName">Самурай</h3>
+                </div>
+            </div>
+            <!-- Плейлист справа -->
+            <div class="playlist-container">
+                <h4>Голосовые сообщения</h4>
+                <div class="playlist" id="playlist">
+                </div>
+            </div>
+            
+            <!-- Кнопка закрытия -->
+            <button class="player-close" id="closePlayer">✕</button>
+        </div>
+    </div>
+</div>
+     <script src="index.js"></script>
+</body>
+</html>
